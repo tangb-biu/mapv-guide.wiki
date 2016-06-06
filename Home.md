@@ -1,4 +1,5 @@
-#mapv分析：#
+#mapv分析：(API解读)#
+
 ##1 util 工具类
 ###1.1 isPlainObject:
 参数：obj</br>
@@ -25,3 +26,7 @@
 <p>
 MVCObject类是mapv的核心类，它实现了mapv数据(对象)绑定，动态获取(设置属性)等特性。
 </p>  
+###2.1 set:
+参数：key,value
+功能：动态设置属性并更新到页面上
+

@@ -64,6 +64,37 @@ MVCObject类是mapv的核心类，它实现了mapv数据(对象)绑定，动态�
 ###3.3 dispatchEvent:
 参数:type,handler(同3.1)<br>
 功能:派发自定义事件,使绑定到事件上的函数都触发
+##4 DataRange 类:
+构造函数参数:layer,mapv主件对象<br/>
+DataRange 和 layer的 'data' 绑定
+该类的主要作用是作为图例项确定值的显示范围和显示方式与类型
+##5 Animation 类:
+定义动画类
+##6 Mapv:主类
+### 6.1 构造函数:
+参数:{
+map:map, //当前地图对象
+drawTypeControl:false,
+drawTypeControlOptions:{}
+}
+##7 CanvasLayer类:
+<p>说明:该类构建了一个一直覆盖在当前视野的canvas对象,并且该类继承自BMap.Overlay类,当地图缩放或移动时就会触发draw方法重绘当前canvas.这也是mapv根据地图变化而实时渲染而不加监听的魅力所在。</p>
+##8 Layer 类:
+<p>说明:这是跟绘制图形最为接近的控制类了,该类向用户提供,接受配置</p>
+构造参数说明:<br/>
+mapv:当前的mapv对象<br/>
+map:当前地图对象<br/>
+data:当前要展示的数据,数据格式为[{lng:lng,lat:lat,count:count}...]<br/>
+dataType:数据类型,为point或polygon<br/>
+animationOptions:动画配置<br/>
+coordType:地图坐标类型,取值为bd09ll、bd09mc、gcj02、wgs84<br/>
+drawType:绘制类型,为mapv所提供的类型<br/>
+animation:是否显示动画<br/>
+dataRangeControl:是否显示图例项
+##9 DataRangeControl:
+<p>图例项类</p>
+##9 Drawer 类:
+该类是所有绘制类的父类，承担了绘制的责任
 
 
 
